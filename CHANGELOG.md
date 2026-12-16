@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (Unreleased)
+## 1.0.0 - 2026-12-16
 
 ### Changed
 - License: ys-defender-history-parser is now copyright Shirofune Security Co., Ltd. and released
